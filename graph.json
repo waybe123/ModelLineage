@@ -1,0 +1,57 @@
+{
+  "47821ee778534e67a7a0b110cd664f51": {
+    "kind": "evaluation",
+    "parents": [
+      "3c9cdb8e740746558d406d8106c4f1ed"
+    ],
+    "files": {},
+    "meta": {
+      "accuracy": 0.7153652392947103
+    }
+  },
+  "3c9cdb8e740746558d406d8106c4f1ed": {
+    "kind": "model",
+    "parents": [
+      "17e8dd0ace6e49969c3a14f8e709b793"
+    ],
+    "files": {
+      "tree.npz": "ff912feeb945726be1166420aab0f92d557b471558ada1b896d7e895bbc761f7"
+    },
+    "meta": {
+      "stage": "candidate"
+    }
+  },
+  "17e8dd0ace6e49969c3a14f8e709b793": {
+    "kind": "run",
+    "parents": [
+      "6f193b58e736428ca8de2e526d6097fd"
+    ],
+    "files": {},
+    "meta": {
+      "depth": 8,
+      "seed": 42,
+      "accuracy": 0.7153652392947103,
+      "python": "3.12.9",
+      "numpy": "2.5.5",
+      "status": "complete"
+    }
+  },
+  "6f193b58e736428ca8de2e526d6097fd": {
+    "kind": "dataset",
+    "parents": [
+      "f7a393391ddb4e53ae96271c0174a0f8"
+    ],
+    "files": {
+      "digits.npy": "e255bfd25e4b5aa44cc8f623b570cf428ee759ec3986dfe1c8ff8a922281d8fc"
+    },
+    "meta": {}
+  },
+  "f7a393391ddb4e53ae96271c0174a0f8": {
+    "kind": "dataset",
+    "parents": [],
+    "files": {
+      "digits.npy": "c448e1b4dccbc9c2c036796c8d215ab608c203501f4fa1f88f7e13ac8a7225f8"
+    },
+    "meta": {}
+  }
+}

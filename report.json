@@ -1,0 +1,43 @@
+{
+  "rows": [
+    {
+      "run": "5439578a",
+      "depth": 3,
+      "accuracy": 0.37279596977329976,
+      "register_ms": 20.951000042259693,
+      "hash": "f267a32f04"
+    },
+    {
+      "run": "5a20d088",
+      "depth": 8,
+      "accuracy": 0.7153652392947103,
+      "register_ms": 26.27330005634576,
+      "hash": "ff912feeb9"
+    },
+    {
+      "run": "17e8dd0a",
+      "depth": 8,
+      "accuracy": 0.7153652392947103,
+      "register_ms": 29.49760004412383,
+      "hash": "ff912feeb9"
+    }
+  ],
+  "run": "17e8dd0ace6e49969c3a14f8e709b793",
+  "hash_MB_s": 110.1812054327716,
+  "snapshot_ms": 19.217099994421005,
+  "query_ms": 0.5588,
+  "graph_ms": 3.8876,
+  "logical": 1857792,
+  "allocated": 1839088,
+  "dedup_ratio": 1.010170258301941,
+  "deviation": 0.0,
+  "seconds": 0.474,
+  "peak_RAM_MiB": 712.25,
+  "GPU": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "peak_allocated_MiB": 0.0,
+  "curve": [
+    0.37279596977329976,
+    0.7153652392947103,
+    0.7153652392947103
+  ]
+}

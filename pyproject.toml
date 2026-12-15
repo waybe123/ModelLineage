@@ -1,0 +1,12 @@
+[build-system]
+requires=["setuptools>=69","wheel"]
+build-backend="setuptools.build_meta"
+[project]
+name="modellineage"
+version="0.1.0"
+requires-python=">=3.10"
+dependencies=["torch", "numpy", "pillow", "psutil", "scikit-learn"]
+[project.scripts]
+modellineage="modellineage:main"
+[tool.setuptools.package-data]
+modellineage=["index.html"]

@@ -1,0 +1,2 @@
+include smoke_test.py report.json view.png CHANGELOG.md SECURITY.md CONTRIBUTING.md DEVELOPMENT_STATUS.md
+include docs/images/screenshot.png
